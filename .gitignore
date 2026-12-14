@@ -1,0 +1,23 @@
+# Secrets
+.env
+api/config/settings.json
+api/config/.settings-*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+.idea/
+
+# Prospect reference material for brainstorming (never commit)
+TempAssets/
